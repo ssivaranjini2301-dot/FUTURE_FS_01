@@ -1,0 +1,114 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #10101c;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+/* Navigation */
+nav {
+    margin-bottom: 40px;
+}
+
+nav a {
+    color: #a78bfa;
+    text-decoration: none;
+    margin: 10px;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+/* Main Heading */
+h1 {
+    color: #a78bfa;
+    font-size: 45px;
+    margin: 40px 0 15px;
+}
+
+h2 {
+    color: #c4b5fd;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+h3 {
+    color: #ddd6fe;
+    margin-bottom: 10px;
+}
+
+p {
+    color: #d1d5db;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+/* Sections */
+section {
+    background: #1c1c30;
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 30px;
+    border-radius: 15px;
+    border: 1px solid #393052;
+}
+
+/* Project Cards */
+section div {
+    background: #272740;
+    padding: 20px;
+    margin: 15px 0;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+section div:hover {
+    transform: translateY(-5px);
+    background: #343454;
+}
+
+/* Links */
+a {
+    color: #a78bfa;
+    text-decoration: none;
+}
+
+a:hover {
+    color: white;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+    body {
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    section {
+        padding: 20px;
+    }
+}
+
