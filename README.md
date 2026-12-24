@@ -1,37 +1,32 @@
 # Personal Portfolio Website
 
-Welcome to my personal portfolio!
+A responsive personal portfolio website developed to showcase my profile, education, technical skills, projects, and contact information.
 
-## About Me
-I am Sivaranjini, an Artificial Intelligence and Data Science student. This website introduces my educational background, technical skills, projects, and contact information.
+## About the Project
 
-## Project Objective
-To create a personal portfolio website that showcases my profile and development skills.
+This portfolio was created as part of my **Future Interns – Full Stack Web Development Internship (Task 1)**. It provides an overview of my academic background, technical skills, and projects.
 
 ## Technologies Used
+
 - HTML5
 - CSS3
 - JavaScript
+- EmailJS
 
-## Website Sections
-- Home
-- About Me
-- Education
-- Technical Skills
-- My Projects
-- Contact
+## Key Features
 
-## Features
-- Simple and responsive design
+- Responsive and user-friendly design
 - Smooth scrolling navigation
-- Social media links
-- Easy-to-use layout
-
-## Project Files
-- `index.html` – Website structure
-- `style.css` – Website styling
-- `script.js` – JavaScript functionality
+- About, Education, Skills, and Projects sections
+- Downloadable resume
+- Contact form with EmailJS email integration
 
 ## Developer
-Sivaranjini  
-B.Tech Artificial Intelligence and Data Science
+
+**S. Sivaranjini**
+
+B.Tech – Artificial Intelligence and Data Science  
+KPR Institute of Engineering and Technology, Coimbatore
+
+- **GitHub:** https://github.com/ssivaranjini2301-dot
+- **LinkedIn:** https://www.linkedin.com/in/sivaranjini-s-aa1103381?utm_source=share_via&utm_content=profile&utm_medium=member_android
